@@ -310,13 +310,13 @@ ui <- fluidPage(
     title = "MARTA Live Rail Map",
     windowTitle = "MARTA Live Rail Map"
   ),
-  p("Live train positions and station arrival boards, refreshed every few seconds. Click a station for its board."),
+  p("Live train positions and station arrival boards. Hover over a train to see its status, click a station for its live board."),
 
   div(class = "map-card", leafletOutput("map", height = "70vh")),
 
   div(
     class = "analytics-card",
-    h4("Train performance"),
+    h4("Aggregate Train Performance"),
     # Shared by both charts
     fluidRow(
       column(3, selectInput("chart_group", "Group by", choices = c("Line" = "line", "Station" = "station"), width = "100%")),
